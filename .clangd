@@ -1,0 +1,18 @@
+CompileFlags:
+  Add:
+    - --target=avr
+    - -mmcu=atmega328p
+    - -D__AVR_ATmega328P__
+    - -DF_CPU=16000000L
+    - -DARDUINO=10808
+    - -DARDUINO_AVR_UNO
+    - -DARDUINO_ARCH_AVR
+    - -nostdinc
+    - -nostdinc++
+    - -isystem/opt/homebrew/opt/avr-gcc/avr/include
+    - -Wno-unknown-attributes
+  Remove:
+    - -mmcu=*
+    - -f*
+    - -m*
+    - -specs=*
